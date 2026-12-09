@@ -1,5 +1,6 @@
 package com.mycompany.edulms10.dao;
 
+import com.mycompany.edulms10.exception.AlreadyEnrolledException;
 import com.mycompany.edulms10.model.Course;
 import com.mycompany.edulms10.model.Enrollment;
 import com.mycompany.edulms10.model.Student;
@@ -13,9 +14,9 @@ import java.util.List;
 
 public class EnrollmentDAO {
 
-    public boolean save(Enrollment enrollment) throws SQLException {
+    public void save(Enrollment enrollment) throws SQLException, AlreadyEnrolledException {
         if (isEnrolled(enrollment.getStudent().getId(), enrollment.getCourse().getId())) {
-            return false;
+            throw new AlreadyEnrolledException("الطالب مسجل في هذه الدورة مسبقًا");
         }
         String sql = "INSERT INTO enrollments (student_id, course_id) VALUES (?, ?)";
         try (Connection conn = DatabaseConnection.getConnection();
@@ -24,7 +25,6 @@ public class EnrollmentDAO {
             ps.setInt(2, enrollment.getCourse().getId());
             ps.executeUpdate();
         }
-        return true;
     }
 
     public boolean isEnrolled(int studentId, int courseId) throws SQLException {
