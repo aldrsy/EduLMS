@@ -33,6 +33,6 @@ public class Student extends User {
      */
     @Override
     public String getDashboardUrl() {
-        return "mycourses.jsp";
+      return "mycourses";
     }
 }
