@@ -1,0 +1,8 @@
+
+target/
+build/
+nbproject/private/
+*.db
+*.class
+.idea/
+*.log
