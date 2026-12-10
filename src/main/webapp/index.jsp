@@ -41,7 +41,7 @@
                 for (Course course : courses) {
         %>
             <div class="course-card">
-                <h3><%= course.getTitle() %></h3>
+                <h3><a href="${pageContext.request.contextPath}/course?id=<%= course.getId() %>"><%= course.getTitle() %></a></h3>
                 <p class="teacher">المعلم: <%= course.getTeacher() != null ? course.getTeacher().getUsername() : "" %></p>
                 <p><%= course.getDescription() != null ? course.getDescription() : "" %></p>
             </div>

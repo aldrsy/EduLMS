@@ -167,3 +167,25 @@ body.auth-page {
     text-align: center;
     grid-column: 1 / -1;
 }
+.course-detail {
+    background: #ffffff;
+    border-radius: 10px;
+    padding: 24px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.course-detail h2 {
+    margin: 0 0 8px;
+    color: #1565c0;
+}
+
+.enroll-btn {
+    width: auto;
+    padding: 12px 28px;
+    margin-top: 16px;
+}
+
+.status-ok {
+    color: #2e7d32;
+    font-weight: bold;
+}
