@@ -287,3 +287,28 @@ body.auth-page {
     border-radius: 10px;
     margin-top: 16px;
 }
+.users-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #ffffff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    margin-top: 16px;
+}
+
+.users-table th,
+.users-table td {
+    padding: 12px;
+    border-bottom: 1px solid #eeeeee;
+    text-align: right;
+}
+
+.users-table th {
+    background: #1565c0;
+    color: #ffffff;
+}
+
+.users-table form {
+    margin: 0;
+}

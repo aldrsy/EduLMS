@@ -8,13 +8,7 @@
     <link rel="stylesheet" href="${pageContext.request.contextPath}/css/style.css">
 </head>
 <body class="page-body">
-    <header class="site-header">
-        <h1>EduLMS</h1>
-        <nav>
-            <a href="${pageContext.request.contextPath}/courses">الدورات</a>
-            <a href="${pageContext.request.contextPath}/teacher/dashboard">لوحة المعلم</a>
-        </nav>
-    </header>
+   <%@ include file="/header.jsp" %>
 
     <main class="container">
         <div class="course-detail">

@@ -18,17 +18,7 @@
         List<Lesson> lessons = (List<Lesson>) request.getAttribute("lessons");
     %>
 
-    <header class="site-header">
-        <h1>EduLMS</h1>
-        <nav>
-            <a href="${pageContext.request.contextPath}/courses">الدورات</a>
-            <% if (currentUser != null) { %>
-                <a href="${pageContext.request.contextPath}/mycourses">دوراتي</a>
-            <% } else { %>
-                <a href="${pageContext.request.contextPath}/login">تسجيل الدخول</a>
-            <% } %>
-        </nav>
-    </header>
+   <%@ include file="/header.jsp" %>
 
     <main class="container">
         <div class="course-detail">

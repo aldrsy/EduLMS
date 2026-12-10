@@ -33,6 +33,6 @@ public class Admin extends User {
      */
     @Override
     public String getDashboardUrl() {
-        return "admin/users.jsp";
+        return "admin/users";
     }
 }

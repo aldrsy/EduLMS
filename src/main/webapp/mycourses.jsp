@@ -18,13 +18,7 @@
         DateTimeFormatter formatter = DateTimeFormatter.ofPattern("yyyy-MM-dd");
     %>
 
-    <header class="site-header">
-        <h1>EduLMS</h1>
-        <nav>
-            <a href="${pageContext.request.contextPath}/courses">الدورات</a>
-            <a href="${pageContext.request.contextPath}/mycourses">دوراتي</a>
-        </nav>
-    </header>
+    <%@ include file="/header.jsp" %>
 
     <main class="container">
         <h2>مرحبًا <%= currentUser.getUsername() %></h2>

@@ -10,14 +10,7 @@
     <link rel="stylesheet" href="${pageContext.request.contextPath}/css/style.css">
 </head>
 <body class="page-body">
-    <header class="site-header">
-        <h1>EduLMS</h1>
-        <nav>
-            <a href="${pageContext.request.contextPath}/courses">الدورات</a>
-            <a href="${pageContext.request.contextPath}/login">تسجيل الدخول</a>
-            <a href="${pageContext.request.contextPath}/register">إنشاء حساب</a>
-        </nav>
-    </header>
+    <%@ include file="/header.jsp" %>
 
     <main class="container">
         <form class="search-form" method="get" action="${pageContext.request.contextPath}/courses">
