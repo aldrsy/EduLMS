@@ -1,4 +1,6 @@
+<%@page import="java.util.List"%>
 <%@page import="com.mycompany.edulms10.model.Course"%>
+<%@page import="com.mycompany.edulms10.model.Lesson"%>
 <%@page import="com.mycompany.edulms10.model.User"%>
 <%@page contentType="text/html" pageEncoding="UTF-8"%>
 <!DOCTYPE html>
@@ -13,6 +15,7 @@
     <%
         Course course = (Course) request.getAttribute("course");
         User currentUser = (User) session.getAttribute("currentUser");
+        List<Lesson> lessons = (List<Lesson>) request.getAttribute("lessons");
     %>
 
     <header class="site-header">
@@ -42,6 +45,26 @@
                 </form>
             <% } else if (Boolean.TRUE.equals(request.getAttribute("enrolled"))) { %>
                 <p class="status-ok">أنت مسجل في هذه الدورة.</p>
+            <% } %>
+
+            <% if (Boolean.TRUE.equals(request.getAttribute("enrolled"))) { %>
+                <h3 class="section-title">الدروس</h3>
+                <%
+                    if (lessons == null || lessons.isEmpty()) {
+                %>
+                    <p>لا توجد دروس بعد.</p>
+                <%
+                    } else {
+                        for (Lesson lesson : lessons) {
+                %>
+                    <div class="lesson-item">
+                        <span><%= lesson.getTitle() %></span>
+                        <a href="${pageContext.request.contextPath}/lesson?id=<%= lesson.getId() %>">مشاهدة</a>
+                    </div>
+                <%
+                        }
+                    }
+                %>
             <% } %>
         </div>
     </main>

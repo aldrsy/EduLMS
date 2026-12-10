@@ -44,8 +44,7 @@
                 for (Enrollment enrollment : enrollments) {
         %>
             <div class="course-card">
-                <h3><%= enrollment.getCourse().getTitle() %></h3>
-                <p><%= enrollment.getCourse().getDescription() != null ? enrollment.getCourse().getDescription() : "" %></p>
+<h3><a href="${pageContext.request.contextPath}/course?id=<%= enrollment.getCourse().getId() %>"><%= enrollment.getCourse().getTitle() %></a></h3>                <p><%= enrollment.getCourse().getDescription() != null ? enrollment.getCourse().getDescription() : "" %></p>
                 <p class="date">تاريخ التسجيل: <%= enrollment.getEnrolledAt() != null ? enrollment.getEnrolledAt().format(formatter) : "" %></p>
             </div>
         <%
