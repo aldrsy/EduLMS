@@ -189,3 +189,33 @@ body.auth-page {
     color: #2e7d32;
     font-weight: bold;
 }
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.inline-btn {
+    width: auto;
+    margin-top: 0;
+    padding: 10px 20px;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.form-stack label {
+    display: block;
+    margin: 12px 0 6px;
+    color: #444444;
+}
+
+.form-stack input,
+.form-stack textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+    font-size: 15px;
+    font-family: Tahoma, Arial, sans-serif;
+}
