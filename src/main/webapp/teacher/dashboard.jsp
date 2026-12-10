@@ -47,6 +47,13 @@
             <div class="course-card">
                 <h3><a href="${pageContext.request.contextPath}/course?id=<%= course.getId() %>"><%= course.getTitle() %></a></h3>
                 <p><%= course.getDescription() != null ? course.getDescription() : "" %></p>
+                <div class="card-actions">
+                    <a class="btn-edit" href="${pageContext.request.contextPath}/teacher/edit-course?id=<%= course.getId() %>">تعديل</a>
+                    <form method="post" action="${pageContext.request.contextPath}/teacher/delete-course" onsubmit="return confirm('هل تريد حذف هذه الدورة؟');">
+                        <input type="hidden" name="id" value="<%= course.getId() %>">
+                        <button type="submit" class="btn-danger">حذف</button>
+                    </form>
+                </div>
             </div>
         <%
                 }

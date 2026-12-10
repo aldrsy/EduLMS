@@ -28,6 +28,17 @@ public class CourseDAO {
         }
     }
 
+    public void update(Course course) throws SQLException {
+        String sql = "UPDATE courses SET title = ?, description = ? WHERE id = ?";
+        try (Connection conn = DatabaseConnection.getConnection();
+             PreparedStatement ps = conn.prepareStatement(sql)) {
+            ps.setString(1, course.getTitle());
+            ps.setString(2, course.getDescription());
+            ps.setInt(3, course.getId());
+            ps.executeUpdate();
+        }
+    }
+
     public List<Course> findAll() throws SQLException {
         String sql = BASE_SELECT + "ORDER BY c.id";
         List<Course> courses = new ArrayList<>();

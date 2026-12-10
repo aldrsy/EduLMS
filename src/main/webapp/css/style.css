@@ -219,3 +219,37 @@ body.auth-page {
     font-size: 15px;
     font-family: Tahoma, Arial, sans-serif;
 }
+.card-actions {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    margin-top: 12px;
+}
+
+.card-actions form {
+    margin: 0;
+}
+
+.btn-edit {
+    display: inline-block;
+    padding: 8px 14px;
+    border-radius: 6px;
+    background: #1565c0;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.btn-danger {
+    padding: 8px 14px;
+    border: none;
+    border-radius: 6px;
+    background: #c62828;
+    color: #ffffff;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.btn-danger:hover {
+    background: #8e0000;
+}
